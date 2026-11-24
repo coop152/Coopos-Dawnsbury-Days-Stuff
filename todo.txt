@@ -29,6 +29,6 @@ battle harbinger mod:
 *DONE* empowered onslaught - feat 12 (this should probably just be a marker, with the implementation in tandem onslaught)
 *DONE* tandem auras - feat 12 (code probably very similar to Tandem Onslaught, just after you sustain using AfterUsingAction.)
 *DONE* maybe add some combat log messages for empowered onslaught, and tandem auras?
-* update the doctrine description with all of this stuff
+*DONE* update the doctrine description with all of this stuff
 
 https://discord.com/channels/1099544488667525171/1142143019068428508/1550531171463602330
