@@ -27,6 +27,8 @@ Some mods for Dawnsbury Days that add things I think are cool, primarily Ancestr
     * Kitsune Spell Mysteries Feat
     * Fierce Foxfire Feat
     * Fox Trick Feat
+    * Killing Stone Feat
+    * Kitsune Spell Expertise Feat
 * Tengu Mod
     * Dogtooth Tengu Heritage
     * Jinxed Tengu Heritage
@@ -45,6 +47,7 @@ Some mods for Dawnsbury Days that add things I think are cool, primarily Ancestr
     * Magpie Snatch Feat
     * Soaring Flight Feat
     * Soaring Form Feat
+    * Harbinger's Caw Feat
     * A bunch of swords:
         * Brace trait
         * Katana
@@ -54,7 +57,7 @@ Some mods for Dawnsbury Days that add things I think are cool, primarily Ancestr
         * Tengu Gale Blade
         * Nodachi
 * Battle Harbinger class archetype
-    * All class features up to level 9
+    * All class features up to level 15
     * All battle aura spells - Bless, Bane, Benediction, and Malediction
     * Harbinger's Resiliency (Functionally identical to the Dedication in tabletop - see differences)
     * Aura Enhancement Feat
@@ -63,6 +66,8 @@ Some mods for Dawnsbury Days that add things I think are cool, primarily Ancestr
     * Harbinger's Protection Feat
     * Creed Magic Feat
     * Harbinger's Armament Feat
+    * Empowered Onslaught Feat
+    * Tandem Auras Feat
 
 ## Building
 
@@ -94,6 +99,7 @@ You need to create a `GameDirectory.props` file in the root of the repo so that 
 * Soaring Flight: Functions like a Leap that can go over creatures. Also, can be made stronger by Powerful Leap.
 * Brace trait: Reduced to a single action, and applies the damage bonus to any attacks made with a reaction Strike, because Ready doesn't exist in Dawnsbury Days.
 * Soaring Form: Your fly speed is equal to your land speed, like all other creatures in Dawnsbury Days.
+* Harbinger's Caw: Reworked to not constantly interrupt you with reaction prompts. Once per day, you indicate an enemy as a free action, and they roll twice and take the worse result for their next check. If the effect is wasted (because the enemy dies or the encounter ends) you get your daily use refunded.
 ### Battle Harbinger
 * Battle Harbinger Dedication: Because archetypes are not implemented in Dawnsbury Days, the archetype is chosen as a doctrine. You also don't have to take the dedication instead of your 2nd level class feat - if you still want it, the new feat Harbinger's Resiliency has identical functionality to the dedication.
 * Battle Font: Instead of the benefits of the battle font applying to all instances of bless and bane, you are granted special versions of the spells named "battle bless" and "battle bane" which use class DC and gain the benefits of battle harbinger feats. Only these versions can be prepared in the font slots, and normal versions of these aura spells are unchanged. (This is mostly for implementation reasons, and if you use these versions exclusively then there should be no mechanical difference.)
